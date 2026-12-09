@@ -23,25 +23,42 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 
   <!-- ============================ SEO ============================ -->
-  <title>Lucas Proteções | Redes de Proteção, Telas Mosqueteiras e Varais em São Paulo</title>
-  <meta name="description" content="Instalação especializada de redes de proteção para janelas, sacadas, escadas, piscinas e pets, telas mosqueteiras sob medida e fabricação própria de varais. Orçamento grátis no WhatsApp.">
-  <meta name="keywords" content="rede de proteção, rede de proteção para janela, rede para sacada, rede para piscina, rede para pets, tela mosqueteira, varal de teto, varal de parede, instalação de rede de proteção, São Paulo">
+  <title>Redes de Proteção em São Paulo | Lucas Proteções</title>
+  <meta name="description" content="Redes de proteção para janelas, sacadas, piscinas e pets, telas mosqueteiras e varais sob medida em São Paulo. Peça orçamento grátis no WhatsApp.">
   <meta name="author" content="Lucas Proteções">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#0d0e11">
-  <!-- ⚠️ Ao publicar, troque pela URL final do site -->
-  <link rel="canonical" href="https://www.lucasprotecoes.com.br/">
+  <link rel="canonical" href="https://lucasprotecoes.com.br/">
+
+  <!-- ================= VERIFICAÇÃO DE PROPRIEDADE =================
+       Google Search Console (método "tag HTML"): cole a meta tag
+       google-site-verification logo abaixo deste comentário.
+       ============================================================== -->
 
   <!-- Open Graph (pré-visualização em WhatsApp, Facebook, LinkedIn…) -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="Lucas Proteções">
-  <meta property="og:title" content="Lucas Proteções | Proteção máxima e tranquilidade para quem você mais ama">
-  <meta property="og:description" content="Redes de proteção, telas mosqueteiras sob medida e varais com acabamento impecável. Peça seu orçamento grátis no WhatsApp.">
-  <meta property="og:image" content="img/logo/logo-512.jpg">
-  <meta property="og:url" content="https://www.lucasprotecoes.com.br/">
-  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:title" content="Redes de Proteção em São Paulo | Lucas Proteções">
+  <meta property="og:description" content="Redes de proteção para janelas, sacadas, piscinas e pets, telas mosqueteiras e varais sob medida em São Paulo. Peça orçamento grátis no WhatsApp.">
+  <meta property="og:url" content="https://lucasprotecoes.com.br/">
+  <meta property="og:image" content="https://lucasprotecoes.com.br/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Rede de proteção instalada em varanda de apartamento pela Lucas Proteções">
 
-  <link rel="icon" type="image/png" href="img/logo/favicon.png">
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://lucasprotecoes.com.br/">
+  <meta name="twitter:title" content="Redes de Proteção em São Paulo | Lucas Proteções">
+  <meta name="twitter:description" content="Redes de proteção para janelas, sacadas, piscinas e pets, telas mosqueteiras e varais sob medida em São Paulo. Peça orçamento grátis no WhatsApp.">
+  <meta name="twitter:image" content="https://lucasprotecoes.com.br/img/og-image.jpg">
+  <meta name="twitter:image:alt" content="Rede de proteção instalada em varanda de apartamento pela Lucas Proteções">
+
+  <!-- Ícones -->
+  <link rel="icon" type="image/jpeg" sizes="192x192" href="img/logo/logo-192.jpg">
+  <link rel="icon" type="image/png" sizes="64x64" href="img/logo/favicon.png">
+  <link rel="apple-touch-icon" href="img/logo/logo-192.jpg">
 
   <!-- Pré-carrega as fontes principais (hospedadas em /fonts) para evitar "pulo" de layout -->
   <link rel="preload" href="fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -54,19 +71,46 @@
   <link rel="stylesheet" href="css/components.css">
   <link rel="stylesheet" href="css/animations.css">
 
-  <!-- Dados estruturados (Google): empresa local. Adicione "telephone" e "address" reais. -->
+  <!-- Dados estruturados (Google): empresa local.
+       PENDENTE: quando tiver os dados reais, acrescente dentro do bloco
+       "HomeAndConstructionBusiness" (trocando tudo que está em MAIÚSCULAS).
+       Use exatamente os mesmos dados do Google Perfil da Empresa.
+
+       "telephone": "+55 11 NUMERO_REAL",
+       "openingHoursSpecification": [{
+         "@type": "OpeningHoursSpecification",
+         "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+         "opens": "HORA_ABERTURA", "closes": "HORA_FECHAMENTO"
+       }],
+       "sameAs": ["URL_DO_INSTAGRAM", "URL_DO_PERFIL_NO_GOOGLE"],
+  -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "HomeAndConstructionBusiness",
-    "name": "Lucas Proteções",
-    "description": "Instalação de redes de proteção, telas mosqueteiras e fabricação de varais.",
-    "image": "img/logo/logo-512.jpg",
-    "areaServed": "São Paulo",
-    "makesOffer": [
-      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Instalação de redes de proteção"}},
-      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Fabricação e instalação de varais"}},
-      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Instalação de telas mosqueteiras"}}
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://lucasprotecoes.com.br/#website",
+        "url": "https://lucasprotecoes.com.br/",
+        "name": "Lucas Proteções",
+        "inLanguage": "pt-BR",
+        "publisher": {"@id": "https://lucasprotecoes.com.br/#empresa"}
+      },
+      {
+        "@type": "HomeAndConstructionBusiness",
+        "@id": "https://lucasprotecoes.com.br/#empresa",
+        "name": "Lucas Proteções",
+        "url": "https://lucasprotecoes.com.br/",
+        "description": "Redes de proteção para janelas, sacadas, piscinas e pets, telas mosqueteiras e varais sob medida em São Paulo. Peça orçamento grátis no WhatsApp.",
+        "logo": "https://lucasprotecoes.com.br/img/logo/logo-512.jpg",
+        "image": "https://lucasprotecoes.com.br/img/og-image.jpg",
+        "areaServed": {"@type": "City", "name": "São Paulo"},
+        "makesOffer": [
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Instalação de redes de proteção"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Instalação de telas mosqueteiras"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Fabricação e instalação de varais"}}
+        ]
+      }
     ]
   }
   </script>
@@ -128,7 +172,7 @@
         <li><a class="nav__link" href="#contato">Contato</a></li>
       </ul>
       <!-- CTA visível só dentro do menu mobile -->
-      <a class="btn btn--primary nav__mobile-cta btn--shine" href="#" data-wa="rapido" target="_blank" rel="noopener">
+      <a class="btn btn--primary nav__mobile-cta btn--shine" href="#" data-wa="rapido" target="_blank" rel="noopener noreferrer">
         <span class="btn__label">Orçamento Rápido</span>
         <svg class="btn__icon"><use href="#i-whatsapp"/></svg>
       </a>
@@ -140,7 +184,7 @@
         <svg class="theme-toggle__icon theme-toggle__icon--sun" aria-hidden="true"><use href="#i-sun"/></svg>
         <svg class="theme-toggle__icon theme-toggle__icon--moon" aria-hidden="true"><use href="#i-moon"/></svg>
       </button>
-      <a class="btn btn--primary btn--sm header__cta btn--shine" href="#" data-wa="rapido" target="_blank" rel="noopener">
+      <a class="btn btn--primary btn--sm header__cta btn--shine" href="#" data-wa="rapido" target="_blank" rel="noopener noreferrer">
         <span class="btn__label">Orçamento Rápido</span>
       </a>
     </div>
@@ -162,20 +206,20 @@
   <!-- Túnel 3D: cartões giram em perspectiva e respondem à rolagem -->
   <div class="tunnel" aria-hidden="true">
     <div class="tunnel__stage" data-tunnel>
-      <figure class="tunnel__card"><img src="img/obras/thumbs/redes-01.jpg" alt="" loading="eager"></figure>
-      <figure class="tunnel__card"><img src="img/obras/thumbs/redes-02.jpg" alt="" loading="eager"></figure>
-      <figure class="tunnel__card"><img src="img/obras/thumbs/piscinas-28.jpg" alt="" loading="eager"></figure>
-      <figure class="tunnel__card"><img src="img/obras/thumbs/redes-04.jpg" alt="" loading="eager"></figure>
-      <figure class="tunnel__card"><img src="img/obras/thumbs/varais-38.jpg" alt="" loading="eager"></figure>
-      <figure class="tunnel__card"><img src="img/obras/thumbs/redes-09.jpg" alt="" loading="eager"></figure>
-      <figure class="tunnel__card"><img src="img/obras/thumbs/piscinas-30.jpg" alt="" loading="eager"></figure>
-      <figure class="tunnel__card"><img src="img/obras/thumbs/redes-03.jpg" alt="" loading="eager"></figure>
-      <figure class="tunnel__card"><img src="img/obras/thumbs/redes-14.jpg" alt="" loading="eager"></figure>
-      <figure class="tunnel__card"><img src="img/obras/thumbs/piscinas-32.jpg" alt="" loading="eager"></figure>
-      <figure class="tunnel__card"><img src="img/obras/thumbs/redes-11.jpg" alt="" loading="eager"></figure>
-      <figure class="tunnel__card"><img src="img/obras/thumbs/redes-08.jpg" alt="" loading="eager"></figure>
-      <figure class="tunnel__card"><img src="img/obras/thumbs/redes-06.jpg" alt="" loading="eager"></figure>
-      <figure class="tunnel__card"><img src="img/obras/thumbs/janelas-20.jpg" alt="" loading="eager"></figure>
+      <figure class="tunnel__card"><img src="img/obras/thumbs/redes-01.jpg" width="720" height="540" alt="" loading="eager"></figure>
+      <figure class="tunnel__card"><img src="img/obras/thumbs/redes-02.jpg" width="720" height="324" alt="" loading="eager"></figure>
+      <figure class="tunnel__card"><img src="img/obras/thumbs/piscinas-28.jpg" width="324" height="720" alt="" loading="eager"></figure>
+      <figure class="tunnel__card"><img src="img/obras/thumbs/redes-04.jpg" width="720" height="324" alt="" loading="eager"></figure>
+      <figure class="tunnel__card"><img src="img/obras/thumbs/varais-38.jpg" width="540" height="720" alt="" loading="eager"></figure>
+      <figure class="tunnel__card"><img src="img/obras/thumbs/redes-09.jpg" width="720" height="540" alt="" loading="eager"></figure>
+      <figure class="tunnel__card"><img src="img/obras/thumbs/piscinas-30.jpg" width="540" height="720" alt="" loading="eager"></figure>
+      <figure class="tunnel__card"><img src="img/obras/thumbs/redes-03.jpg" width="720" height="540" alt="" loading="eager"></figure>
+      <figure class="tunnel__card"><img src="img/obras/thumbs/redes-14.jpg" width="540" height="720" alt="" loading="eager"></figure>
+      <figure class="tunnel__card"><img src="img/obras/thumbs/piscinas-32.jpg" width="720" height="540" alt="" loading="eager"></figure>
+      <figure class="tunnel__card"><img src="img/obras/thumbs/redes-11.jpg" width="720" height="324" alt="" loading="eager"></figure>
+      <figure class="tunnel__card"><img src="img/obras/thumbs/redes-08.jpg" width="720" height="405" alt="" loading="eager"></figure>
+      <figure class="tunnel__card"><img src="img/obras/thumbs/redes-06.jpg" width="720" height="324" alt="" loading="eager"></figure>
+      <figure class="tunnel__card"><img src="img/obras/thumbs/janelas-20.jpg" width="324" height="720" alt="" loading="eager"></figure>
     </div>
   </div>
 
@@ -187,7 +231,7 @@
     <p class="hero__sub reveal" data-reveal="up" data-delay="500">Instalação especializada de redes de proteção, telas mosqueteiras sob medida e fabricação própria de varais com acabamento impecável e alta durabilidade.</p>
 
     <div class="hero__actions reveal" data-reveal="up" data-delay="650">
-      <a class="btn btn--primary btn--lg btn--shine" href="#" data-wa="geral" data-magnetic target="_blank" rel="noopener">
+      <a class="btn btn--primary btn--lg btn--shine" href="#" data-wa="geral" data-magnetic target="_blank" rel="noopener noreferrer">
         <svg class="btn__icon btn__icon--lead"><use href="#i-whatsapp"/></svg>
         <span class="btn__label">Solicitar Orçamento Grátis no WhatsApp</span>
       </a>
@@ -232,7 +276,7 @@
       <!-- Card 1: Redes de proteção -->
       <article class="card reveal" data-reveal="up" data-spotlight>
         <div class="card__media">
-          <img src="img/obras/thumbs/redes-01.jpg" width="720" height="405" loading="lazy" alt="Rede de proteção instalada em sacada com vista da cidade de São Paulo">
+          <img src="img/obras/thumbs/redes-01.jpg" width="720" height="540" loading="lazy" alt="Rede de proteção em varanda de apartamento com vista da cidade ao pôr do sol">
         </div>
         <div class="card__body">
           <svg class="card__icon" aria-hidden="true"><use href="#i-net"/></svg>
@@ -241,7 +285,7 @@
           <ul class="tags">
             <li>Janelas</li><li>Sacadas</li><li>Escadas</li><li>Piscinas</li><li>Pets</li>
           </ul>
-          <a class="btn btn--dark btn--shine" href="#" data-wa="rede" target="_blank" rel="noopener">
+          <a class="btn btn--dark btn--shine" href="#" data-wa="rede" target="_blank" rel="noopener noreferrer">
             <span class="btn__label">Orçar Rede de Proteção</span>
             <svg class="btn__icon"><use href="#i-arrow"/></svg>
           </a>
@@ -251,7 +295,7 @@
       <!-- Card 2: Varais -->
       <article class="card reveal" data-reveal="up" data-delay="120" data-spotlight>
         <div class="card__media">
-          <img src="img/obras/thumbs/varais-38.jpg" width="720" height="405" loading="lazy" alt="Varal de teto fabricado e instalado em área de serviço">
+          <img src="img/obras/thumbs/varais-38.jpg" width="540" height="720" loading="lazy" alt="Varal de teto com manivela em área de serviço">
         </div>
         <div class="card__body">
           <svg class="card__icon" aria-hidden="true"><use href="#i-line"/></svg>
@@ -260,7 +304,7 @@
           <ul class="tags">
             <li>Varal de teto</li><li>Varal de parede</li><li>Sob medida</li>
           </ul>
-          <a class="btn btn--dark btn--shine" href="#" data-wa="varal" target="_blank" rel="noopener">
+          <a class="btn btn--dark btn--shine" href="#" data-wa="varal" target="_blank" rel="noopener noreferrer">
             <span class="btn__label">Orçar Varal Sob Medida</span>
             <svg class="btn__icon"><use href="#i-arrow"/></svg>
           </a>
@@ -270,7 +314,7 @@
       <!-- Card 3: Telas mosqueteiras -->
       <article class="card reveal" data-reveal="up" data-delay="240" data-spotlight>
         <div class="card__media">
-          <img src="img/obras/thumbs/mosqueteiras-45.jpg" width="720" height="405" loading="lazy" alt="Tela mosqueteira sob medida instalada em porta de varanda">
+          <img src="img/obras/thumbs/mosqueteiras-45.jpg" width="324" height="720" loading="lazy" alt="Tela mosqueteira sob medida instalada em porta de varanda">
         </div>
         <div class="card__body">
           <svg class="card__icon" aria-hidden="true"><use href="#i-screen"/></svg>
@@ -279,7 +323,7 @@
           <ul class="tags">
             <li>Janelas</li><li>Portas</li><li>Sob medida</li>
           </ul>
-          <a class="btn btn--dark btn--shine" href="#" data-wa="mosqueteira" target="_blank" rel="noopener">
+          <a class="btn btn--dark btn--shine" href="#" data-wa="mosqueteira" target="_blank" rel="noopener noreferrer">
             <span class="btn__label">Orçar Tela Mosqueteira</span>
             <svg class="btn__icon"><use href="#i-arrow"/></svg>
           </a>
@@ -316,323 +360,323 @@
     <!-- Grid responsivo de fotos -->
     <ul class="gallery__grid" id="galleryGrid">
           <li class="gallery__item" data-cat="redes">
-            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção instalada em sacada de apartamento em São Paulo">
-              <img src="img/obras/thumbs/redes-01.jpg" data-full="img/obras/redes-01.jpg" width="720" height="540" loading="lazy" decoding="async" alt="Rede de proteção instalada em sacada de apartamento em São Paulo">
+            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção em varanda de apartamento com vista da cidade ao pôr do sol">
+              <img src="img/obras/thumbs/redes-01.jpg" width="720" height="540" data-full="img/obras/redes-01.jpg" loading="lazy" decoding="async" alt="Rede de proteção em varanda de apartamento com vista da cidade ao pôr do sol">
               <span class="gallery__tag">Rede de Proteção</span>
               <span class="gallery__zoom" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
             </button>
           </li>
           <li class="gallery__item" data-cat="redes">
-            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Instalação de rede de proteção em varanda com vista da cidade">
-              <img src="img/obras/thumbs/redes-02.jpg" data-full="img/obras/redes-02.jpg" width="720" height="324" loading="lazy" decoding="async" alt="Instalação de rede de proteção em varanda com vista da cidade">
+            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção em varanda de apartamento com sala de estar integrada">
+              <img src="img/obras/thumbs/redes-02.jpg" width="720" height="324" data-full="img/obras/redes-02.jpg" loading="lazy" decoding="async" alt="Rede de proteção em varanda de apartamento com sala de estar integrada">
               <span class="gallery__tag">Rede de Proteção</span>
               <span class="gallery__zoom" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
             </button>
           </li>
           <li class="gallery__item" data-cat="redes">
-            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção para sacada com acabamento profissional em São Paulo">
-              <img src="img/obras/thumbs/redes-03.jpg" data-full="img/obras/redes-03.jpg" width="720" height="540" loading="lazy" decoding="async" alt="Rede de proteção para sacada com acabamento profissional em São Paulo">
+            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção em varanda ampla com revestimento escuro">
+              <img src="img/obras/thumbs/redes-03.jpg" width="720" height="540" data-full="img/obras/redes-03.jpg" loading="lazy" decoding="async" alt="Rede de proteção em varanda ampla com revestimento escuro">
               <span class="gallery__tag">Rede de Proteção</span>
               <span class="gallery__zoom" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
             </button>
           </li>
           <li class="gallery__item" data-cat="redes">
-            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Tela de proteção em varanda gourmet de apartamento">
-              <img src="img/obras/thumbs/redes-04.jpg" data-full="img/obras/redes-04.jpg" width="720" height="324" loading="lazy" decoding="async" alt="Tela de proteção em varanda gourmet de apartamento">
+            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção em varanda de apartamento com vista noturna da cidade">
+              <img src="img/obras/thumbs/redes-04.jpg" width="720" height="324" data-full="img/obras/redes-04.jpg" loading="lazy" decoding="async" alt="Rede de proteção em varanda de apartamento com vista noturna da cidade">
               <span class="gallery__tag">Rede de Proteção</span>
               <span class="gallery__zoom" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
             </button>
           </li>
           <li class="gallery__item" data-cat="redes">
-            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção instalada em sacada de apartamento em São Paulo">
-              <img src="img/obras/thumbs/redes-05.jpg" data-full="img/obras/redes-05.jpg" width="540" height="720" loading="lazy" decoding="async" alt="Rede de proteção instalada em sacada de apartamento em São Paulo">
+            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção em varanda de apartamento com mesa e cadeiras">
+              <img src="img/obras/thumbs/redes-05.jpg" width="540" height="720" data-full="img/obras/redes-05.jpg" loading="lazy" decoding="async" alt="Rede de proteção em varanda de apartamento com mesa e cadeiras">
               <span class="gallery__tag">Rede de Proteção</span>
               <span class="gallery__zoom" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
             </button>
           </li>
           <li class="gallery__item" data-cat="redes">
-            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Instalação de rede de proteção em varanda com vista da cidade">
-              <img src="img/obras/thumbs/redes-06.jpg" data-full="img/obras/redes-06.jpg" width="720" height="324" loading="lazy" decoding="async" alt="Instalação de rede de proteção em varanda com vista da cidade">
+            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção em varanda de apartamento com mesa de jantar e luminária">
+              <img src="img/obras/thumbs/redes-06.jpg" width="720" height="324" data-full="img/obras/redes-06.jpg" loading="lazy" decoding="async" alt="Rede de proteção em varanda de apartamento com mesa de jantar e luminária">
               <span class="gallery__tag">Rede de Proteção</span>
               <span class="gallery__zoom" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
             </button>
           </li>
           <li class="gallery__item" data-cat="redes">
-            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção para sacada com acabamento profissional em São Paulo">
-              <img src="img/obras/thumbs/redes-07.jpg" data-full="img/obras/redes-07.jpg" width="720" height="405" loading="lazy" decoding="async" alt="Rede de proteção para sacada com acabamento profissional em São Paulo">
+            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção em varanda de apartamento com vista para torres residenciais">
+              <img src="img/obras/thumbs/redes-07.jpg" width="720" height="405" data-full="img/obras/redes-07.jpg" loading="lazy" decoding="async" alt="Rede de proteção em varanda de apartamento com vista para torres residenciais">
               <span class="gallery__tag">Rede de Proteção</span>
               <span class="gallery__zoom" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
             </button>
           </li>
           <li class="gallery__item" data-cat="redes">
-            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Tela de proteção em varanda gourmet de apartamento">
-              <img src="img/obras/thumbs/redes-08.jpg" data-full="img/obras/redes-08.jpg" width="720" height="405" loading="lazy" decoding="async" alt="Tela de proteção em varanda gourmet de apartamento">
+            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção em varanda com plantas ao entardecer">
+              <img src="img/obras/thumbs/redes-08.jpg" width="720" height="405" data-full="img/obras/redes-08.jpg" loading="lazy" decoding="async" alt="Rede de proteção em varanda com plantas ao entardecer">
               <span class="gallery__tag">Rede de Proteção</span>
               <span class="gallery__zoom" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
             </button>
           </li>
           <li class="gallery__item" data-cat="redes">
-            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção instalada em sacada de apartamento em São Paulo">
-              <img src="img/obras/thumbs/redes-09.jpg" data-full="img/obras/redes-09.jpg" width="720" height="540" loading="lazy" decoding="async" alt="Rede de proteção instalada em sacada de apartamento em São Paulo">
+            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção em sacada com guarda-corpo de vidro">
+              <img src="img/obras/thumbs/redes-09.jpg" width="720" height="540" data-full="img/obras/redes-09.jpg" loading="lazy" decoding="async" alt="Rede de proteção em sacada com guarda-corpo de vidro">
               <span class="gallery__tag">Rede de Proteção</span>
               <span class="gallery__zoom" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
             </button>
           </li>
           <li class="gallery__item" data-cat="redes">
-            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Instalação de rede de proteção em varanda com vista da cidade">
-              <img src="img/obras/thumbs/redes-10.jpg" data-full="img/obras/redes-10.jpg" width="720" height="324" loading="lazy" decoding="async" alt="Instalação de rede de proteção em varanda com vista da cidade">
+            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção em varanda de apartamento com vista para prédios e árvores">
+              <img src="img/obras/thumbs/redes-10.jpg" width="720" height="324" data-full="img/obras/redes-10.jpg" loading="lazy" decoding="async" alt="Rede de proteção em varanda de apartamento com vista para prédios e árvores">
               <span class="gallery__tag">Rede de Proteção</span>
               <span class="gallery__zoom" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
             </button>
           </li>
           <li class="gallery__item" data-cat="redes">
-            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção para sacada com acabamento profissional em São Paulo">
-              <img src="img/obras/thumbs/redes-11.jpg" data-full="img/obras/redes-11.jpg" width="720" height="324" loading="lazy" decoding="async" alt="Rede de proteção para sacada com acabamento profissional em São Paulo">
+            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção em varanda de apartamento com vista panorâmica da cidade">
+              <img src="img/obras/thumbs/redes-11.jpg" width="720" height="324" data-full="img/obras/redes-11.jpg" loading="lazy" decoding="async" alt="Rede de proteção em varanda de apartamento com vista panorâmica da cidade">
               <span class="gallery__tag">Rede de Proteção</span>
               <span class="gallery__zoom" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
             </button>
           </li>
           <li class="gallery__item" data-cat="redes">
-            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Tela de proteção em varanda gourmet de apartamento">
-              <img src="img/obras/thumbs/redes-12.jpg" data-full="img/obras/redes-12.jpg" width="324" height="720" loading="lazy" decoding="async" alt="Tela de proteção em varanda gourmet de apartamento">
+            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção em varanda estreita com grama sintética">
+              <img src="img/obras/thumbs/redes-12.jpg" width="324" height="720" data-full="img/obras/redes-12.jpg" loading="lazy" decoding="async" alt="Rede de proteção em varanda estreita com grama sintética">
               <span class="gallery__tag">Rede de Proteção</span>
               <span class="gallery__zoom" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
             </button>
           </li>
           <li class="gallery__item" data-cat="redes">
-            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção instalada em sacada de apartamento em São Paulo">
-              <img src="img/obras/thumbs/redes-13.jpg" data-full="img/obras/redes-13.jpg" width="540" height="720" loading="lazy" decoding="async" alt="Rede de proteção instalada em sacada de apartamento em São Paulo">
+            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção cobrindo corredor externo de sacada">
+              <img src="img/obras/thumbs/redes-13.jpg" width="540" height="720" data-full="img/obras/redes-13.jpg" loading="lazy" decoding="async" alt="Rede de proteção cobrindo corredor externo de sacada">
               <span class="gallery__tag">Rede de Proteção</span>
               <span class="gallery__zoom" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
             </button>
           </li>
           <li class="gallery__item" data-cat="redes">
-            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Instalação de rede de proteção em varanda com vista da cidade">
-              <img src="img/obras/thumbs/redes-14.jpg" data-full="img/obras/redes-14.jpg" width="540" height="720" loading="lazy" decoding="async" alt="Instalação de rede de proteção em varanda com vista da cidade">
+            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção em sacada com guarda-corpo de vidro e vista para morros">
+              <img src="img/obras/thumbs/redes-14.jpg" width="540" height="720" data-full="img/obras/redes-14.jpg" loading="lazy" decoding="async" alt="Rede de proteção em sacada com guarda-corpo de vidro e vista para morros">
               <span class="gallery__tag">Rede de Proteção</span>
               <span class="gallery__zoom" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
             </button>
           </li>
           <li class="gallery__item" data-cat="redes">
-            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção para sacada com acabamento profissional em São Paulo">
-              <img src="img/obras/thumbs/redes-15.jpg" data-full="img/obras/redes-15.jpg" width="720" height="324" loading="lazy" decoding="async" alt="Rede de proteção para sacada com acabamento profissional em São Paulo">
+            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção em varanda de apartamento com vista para edifícios">
+              <img src="img/obras/thumbs/redes-15.jpg" width="720" height="324" data-full="img/obras/redes-15.jpg" loading="lazy" decoding="async" alt="Rede de proteção em varanda de apartamento com vista para edifícios">
               <span class="gallery__tag">Rede de Proteção</span>
               <span class="gallery__zoom" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
             </button>
           </li>
           <li class="gallery__item" data-cat="redes">
-            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Tela de proteção em varanda gourmet de apartamento">
-              <img src="img/obras/thumbs/redes-16.jpg" data-full="img/obras/redes-16.jpg" width="720" height="540" loading="lazy" decoding="async" alt="Tela de proteção em varanda gourmet de apartamento">
+            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção com estrutura metálica em sacada curva">
+              <img src="img/obras/thumbs/redes-16.jpg" width="720" height="540" data-full="img/obras/redes-16.jpg" loading="lazy" decoding="async" alt="Rede de proteção com estrutura metálica em sacada curva">
               <span class="gallery__tag">Rede de Proteção</span>
               <span class="gallery__zoom" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
             </button>
           </li>
           <li class="gallery__item" data-cat="redes">
-            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção instalada em sacada de apartamento em São Paulo">
-              <img src="img/obras/thumbs/redes-17.jpg" data-full="img/obras/redes-17.jpg" width="720" height="324" loading="lazy" decoding="async" alt="Rede de proteção instalada em sacada de apartamento em São Paulo">
+            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção em sacada com gradil branco em andar alto">
+              <img src="img/obras/thumbs/redes-17.jpg" width="720" height="324" data-full="img/obras/redes-17.jpg" loading="lazy" decoding="async" alt="Rede de proteção em sacada com gradil branco em andar alto">
               <span class="gallery__tag">Rede de Proteção</span>
               <span class="gallery__zoom" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
             </button>
           </li>
           <li class="gallery__item" data-cat="redes">
-            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Instalação de rede de proteção em varanda com vista da cidade">
-              <img src="img/obras/thumbs/redes-18.jpg" data-full="img/obras/redes-18.jpg" width="324" height="720" loading="lazy" decoding="async" alt="Instalação de rede de proteção em varanda com vista da cidade">
+            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção em sacada de andar alto">
+              <img src="img/obras/thumbs/redes-18.jpg" width="324" height="720" data-full="img/obras/redes-18.jpg" loading="lazy" decoding="async" alt="Rede de proteção em sacada de andar alto">
               <span class="gallery__tag">Rede de Proteção</span>
               <span class="gallery__zoom" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
             </button>
           </li>
           <li class="gallery__item" data-cat="janelas">
-            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção instalada em janela de apartamento em São Paulo">
-              <img src="img/obras/thumbs/janelas-19.jpg" data-full="img/obras/janelas-19.jpg" width="324" height="720" loading="lazy" decoding="async" alt="Rede de proteção instalada em janela de apartamento em São Paulo">
+            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção em janela com moldura preta">
+              <img src="img/obras/thumbs/janelas-19.jpg" width="324" height="720" data-full="img/obras/janelas-19.jpg" loading="lazy" decoding="async" alt="Rede de proteção em janela com moldura preta">
               <span class="gallery__tag">Janelas</span>
               <span class="gallery__zoom" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
             </button>
           </li>
           <li class="gallery__item" data-cat="janelas">
-            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Proteção de janela com rede resistente para crianças e pets">
-              <img src="img/obras/thumbs/janelas-20.jpg" data-full="img/obras/janelas-20.jpg" width="324" height="720" loading="lazy" decoding="async" alt="Proteção de janela com rede resistente para crianças e pets">
+            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção em janela de banheiro">
+              <img src="img/obras/thumbs/janelas-20.jpg" width="324" height="720" data-full="img/obras/janelas-20.jpg" loading="lazy" decoding="async" alt="Rede de proteção em janela de banheiro">
               <span class="gallery__tag">Janelas</span>
               <span class="gallery__zoom" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
             </button>
           </li>
           <li class="gallery__item" data-cat="janelas">
-            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Instalação de rede de proteção em janela de banheiro e área de serviço">
-              <img src="img/obras/thumbs/janelas-21.jpg" data-full="img/obras/janelas-21.jpg" width="540" height="720" loading="lazy" decoding="async" alt="Instalação de rede de proteção em janela de banheiro e área de serviço">
+            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Estrutura em formato de caixa com rede instalada em parede externa">
+              <img src="img/obras/thumbs/janelas-21.jpg" width="540" height="720" data-full="img/obras/janelas-21.jpg" loading="lazy" decoding="async" alt="Estrutura em formato de caixa com rede instalada em parede externa">
               <span class="gallery__tag">Janelas</span>
               <span class="gallery__zoom" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
             </button>
           </li>
           <li class="gallery__item" data-cat="janelas">
-            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção instalada em janela de apartamento em São Paulo">
-              <img src="img/obras/thumbs/janelas-22.jpg" data-full="img/obras/janelas-22.jpg" width="324" height="720" loading="lazy" decoding="async" alt="Rede de proteção instalada em janela de apartamento em São Paulo">
+            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção em janela de vidro fosco com moldura preta">
+              <img src="img/obras/thumbs/janelas-22.jpg" width="324" height="720" data-full="img/obras/janelas-22.jpg" loading="lazy" decoding="async" alt="Rede de proteção em janela de vidro fosco com moldura preta">
               <span class="gallery__tag">Janelas</span>
               <span class="gallery__zoom" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
             </button>
           </li>
           <li class="gallery__item" data-cat="janelas">
-            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Proteção de janela com rede resistente para crianças e pets">
-              <img src="img/obras/thumbs/janelas-23.jpg" data-full="img/obras/janelas-23.jpg" width="324" height="720" loading="lazy" decoding="async" alt="Proteção de janela com rede resistente para crianças e pets">
+            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção branca em janela basculante">
+              <img src="img/obras/thumbs/janelas-23.jpg" width="324" height="720" data-full="img/obras/janelas-23.jpg" loading="lazy" decoding="async" alt="Rede de proteção branca em janela basculante">
               <span class="gallery__tag">Janelas</span>
               <span class="gallery__zoom" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
             </button>
           </li>
           <li class="gallery__item" data-cat="janelas">
-            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Instalação de rede de proteção em janela de banheiro e área de serviço">
-              <img src="img/obras/thumbs/janelas-24.jpg" data-full="img/obras/janelas-24.jpg" width="324" height="720" loading="lazy" decoding="async" alt="Instalação de rede de proteção em janela de banheiro e área de serviço">
+            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção em janela de banheiro com pastilhas azuis">
+              <img src="img/obras/thumbs/janelas-24.jpg" width="324" height="720" data-full="img/obras/janelas-24.jpg" loading="lazy" decoding="async" alt="Rede de proteção em janela de banheiro com pastilhas azuis">
               <span class="gallery__tag">Janelas</span>
               <span class="gallery__zoom" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
             </button>
           </li>
           <li class="gallery__item" data-cat="janelas">
-            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção instalada em janela de apartamento em São Paulo">
-              <img src="img/obras/thumbs/janelas-25.jpg" data-full="img/obras/janelas-25.jpg" width="324" height="720" loading="lazy" decoding="async" alt="Rede de proteção instalada em janela de apartamento em São Paulo">
+            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção com moldura em janela de vidros basculantes">
+              <img src="img/obras/thumbs/janelas-25.jpg" width="324" height="720" data-full="img/obras/janelas-25.jpg" loading="lazy" decoding="async" alt="Rede de proteção com moldura em janela de vidros basculantes">
               <span class="gallery__tag">Janelas</span>
               <span class="gallery__zoom" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
             </button>
           </li>
           <li class="gallery__item" data-cat="janelas">
-            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Proteção de janela com rede resistente para crianças e pets">
-              <img src="img/obras/thumbs/janelas-26.jpg" data-full="img/obras/janelas-26.jpg" width="324" height="720" loading="lazy" decoding="async" alt="Proteção de janela com rede resistente para crianças e pets">
+            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção em janela pequena com moldura clara">
+              <img src="img/obras/thumbs/janelas-26.jpg" width="324" height="720" data-full="img/obras/janelas-26.jpg" loading="lazy" decoding="async" alt="Rede de proteção em janela pequena com moldura clara">
               <span class="gallery__tag">Janelas</span>
               <span class="gallery__zoom" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
             </button>
           </li>
           <li class="gallery__item" data-cat="janelas">
-            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Instalação de rede de proteção em janela de banheiro e área de serviço">
-              <img src="img/obras/thumbs/janelas-27.jpg" data-full="img/obras/janelas-27.jpg" width="324" height="720" loading="lazy" decoding="async" alt="Instalação de rede de proteção em janela de banheiro e área de serviço">
+            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção em janela basculante de banheiro">
+              <img src="img/obras/thumbs/janelas-27.jpg" width="324" height="720" data-full="img/obras/janelas-27.jpg" loading="lazy" decoding="async" alt="Rede de proteção em janela basculante de banheiro">
               <span class="gallery__tag">Janelas</span>
               <span class="gallery__zoom" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
             </button>
           </li>
           <li class="gallery__item" data-cat="piscinas">
-            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção para piscina em casa em São Paulo">
-              <img src="img/obras/thumbs/piscinas-28.jpg" data-full="img/obras/piscinas-28.jpg" width="324" height="720" loading="lazy" decoding="async" alt="Rede de proteção para piscina em casa em São Paulo">
+            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Piscina em área externa de casa">
+              <img src="img/obras/thumbs/piscinas-28.jpg" width="324" height="720" data-full="img/obras/piscinas-28.jpg" loading="lazy" decoding="async" alt="Piscina em área externa de casa">
               <span class="gallery__tag">Piscinas e Quadras</span>
               <span class="gallery__zoom" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
             </button>
           </li>
           <li class="gallery__item" data-cat="piscinas">
-            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Cobertura de segurança para piscina com instalação especializada">
-              <img src="img/obras/thumbs/piscinas-29.jpg" data-full="img/obras/piscinas-29.jpg" width="324" height="720" loading="lazy" decoding="async" alt="Cobertura de segurança para piscina com instalação especializada">
+            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção sobre piscina em área de lazer com deck de madeira">
+              <img src="img/obras/thumbs/piscinas-29.jpg" width="324" height="720" data-full="img/obras/piscinas-29.jpg" loading="lazy" decoding="async" alt="Rede de proteção sobre piscina em área de lazer com deck de madeira">
               <span class="gallery__tag">Piscinas e Quadras</span>
               <span class="gallery__zoom" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
             </button>
           </li>
           <li class="gallery__item" data-cat="piscinas">
-            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção para quadra e área de lazer">
-              <img src="img/obras/thumbs/piscinas-30.jpg" data-full="img/obras/piscinas-30.jpg" width="540" height="720" loading="lazy" decoding="async" alt="Rede de proteção para quadra e área de lazer">
+            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção azul cobrindo piscina de borda reta">
+              <img src="img/obras/thumbs/piscinas-30.jpg" width="540" height="720" data-full="img/obras/piscinas-30.jpg" loading="lazy" decoding="async" alt="Rede de proteção azul cobrindo piscina de borda reta">
               <span class="gallery__tag">Piscinas e Quadras</span>
               <span class="gallery__zoom" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
             </button>
           </li>
           <li class="gallery__item" data-cat="piscinas">
-            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção para piscina em casa em São Paulo">
-              <img src="img/obras/thumbs/piscinas-31.jpg" data-full="img/obras/piscinas-31.jpg" width="720" height="324" loading="lazy" decoding="async" alt="Rede de proteção para piscina em casa em São Paulo">
+            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção cobrindo piscina em jardim">
+              <img src="img/obras/thumbs/piscinas-31.jpg" width="720" height="324" data-full="img/obras/piscinas-31.jpg" loading="lazy" decoding="async" alt="Rede de proteção cobrindo piscina em jardim">
               <span class="gallery__tag">Piscinas e Quadras</span>
               <span class="gallery__zoom" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
             </button>
           </li>
           <li class="gallery__item" data-cat="piscinas">
-            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Cobertura de segurança para piscina com instalação especializada">
-              <img src="img/obras/thumbs/piscinas-32.jpg" data-full="img/obras/piscinas-32.jpg" width="720" height="540" loading="lazy" decoding="async" alt="Cobertura de segurança para piscina com instalação especializada">
+            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Estrutura para rede de proteção em quadra com grama sintética">
+              <img src="img/obras/thumbs/piscinas-32.jpg" width="720" height="540" data-full="img/obras/piscinas-32.jpg" loading="lazy" decoding="async" alt="Estrutura para rede de proteção em quadra com grama sintética">
               <span class="gallery__tag">Piscinas e Quadras</span>
               <span class="gallery__zoom" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
             </button>
           </li>
           <li class="gallery__item" data-cat="piscinas">
-            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção para quadra e área de lazer">
-              <img src="img/obras/thumbs/piscinas-33.jpg" data-full="img/obras/piscinas-33.jpg" width="720" height="540" loading="lazy" decoding="async" alt="Rede de proteção para quadra e área de lazer">
+            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção cercando quadra com grama sintética à noite">
+              <img src="img/obras/thumbs/piscinas-33.jpg" width="720" height="540" data-full="img/obras/piscinas-33.jpg" loading="lazy" decoding="async" alt="Rede de proteção cercando quadra com grama sintética à noite">
               <span class="gallery__tag">Piscinas e Quadras</span>
               <span class="gallery__zoom" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
             </button>
           </li>
           <li class="gallery__item" data-cat="escadas">
-            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção em escada e corredor de casa em São Paulo">
-              <img src="img/obras/thumbs/escadas-34.jpg" data-full="img/obras/escadas-34.jpg" width="324" height="720" loading="lazy" decoding="async" alt="Rede de proteção em escada e corredor de casa em São Paulo">
+            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção em sacada curva de edifício">
+              <img src="img/obras/thumbs/escadas-34.jpg" width="324" height="720" data-full="img/obras/escadas-34.jpg" loading="lazy" decoding="async" alt="Rede de proteção em sacada curva de edifício">
               <span class="gallery__tag">Escadas e Pets</span>
               <span class="gallery__zoom" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
             </button>
           </li>
           <li class="gallery__item" data-cat="escadas">
-            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Proteção de escada com tela resistente e portão de segurança">
-              <img src="img/obras/thumbs/escadas-35.jpg" data-full="img/obras/escadas-35.jpg" width="540" height="720" loading="lazy" decoding="async" alt="Proteção de escada com tela resistente e portão de segurança">
+            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Portão com rede de proteção no acesso a uma escada">
+              <img src="img/obras/thumbs/escadas-35.jpg" width="540" height="720" data-full="img/obras/escadas-35.jpg" loading="lazy" decoding="async" alt="Portão com rede de proteção no acesso a uma escada">
               <span class="gallery__tag">Escadas e Pets</span>
               <span class="gallery__zoom" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
             </button>
           </li>
           <li class="gallery__item" data-cat="escadas">
-            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Rede de proteção em escada e corredor de casa em São Paulo">
-              <img src="img/obras/thumbs/escadas-36.jpg" data-full="img/obras/escadas-36.jpg" width="540" height="720" loading="lazy" decoding="async" alt="Rede de proteção em escada e corredor de casa em São Paulo">
+            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Portão de proteção com tela no topo de uma escada">
+              <img src="img/obras/thumbs/escadas-36.jpg" width="540" height="720" data-full="img/obras/escadas-36.jpg" loading="lazy" decoding="async" alt="Portão de proteção com tela no topo de uma escada">
               <span class="gallery__tag">Escadas e Pets</span>
               <span class="gallery__zoom" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
             </button>
           </li>
           <li class="gallery__item" data-cat="escadas">
-            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Proteção de escada com tela resistente e portão de segurança">
-              <img src="img/obras/thumbs/escadas-37.jpg" data-full="img/obras/escadas-37.jpg" width="540" height="720" loading="lazy" decoding="async" alt="Proteção de escada com tela resistente e portão de segurança">
+            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Portão com rede de proteção em corredor">
+              <img src="img/obras/thumbs/escadas-37.jpg" width="540" height="720" data-full="img/obras/escadas-37.jpg" loading="lazy" decoding="async" alt="Portão com rede de proteção em corredor">
               <span class="gallery__tag">Escadas e Pets</span>
               <span class="gallery__zoom" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
             </button>
           </li>
           <li class="gallery__item" data-cat="varais">
-            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Varal de teto instalado em área de serviço em São Paulo">
-              <img src="img/obras/thumbs/varais-38.jpg" data-full="img/obras/varais-38.jpg" width="540" height="720" loading="lazy" decoding="async" alt="Varal de teto instalado em área de serviço em São Paulo">
+            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Varal de teto com manivela em área de serviço">
+              <img src="img/obras/thumbs/varais-38.jpg" width="540" height="720" data-full="img/obras/varais-38.jpg" loading="lazy" decoding="async" alt="Varal de teto com manivela em área de serviço">
               <span class="gallery__tag">Varais</span>
               <span class="gallery__zoom" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
             </button>
           </li>
           <li class="gallery__item" data-cat="varais">
-            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Fabricação e instalação de varal de teto sob medida">
-              <img src="img/obras/thumbs/varais-39.jpg" data-full="img/obras/varais-39.jpg" width="324" height="720" loading="lazy" decoding="async" alt="Fabricação e instalação de varal de teto sob medida">
+            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Varal de teto instalado em lavanderia">
+              <img src="img/obras/thumbs/varais-39.jpg" width="324" height="720" data-full="img/obras/varais-39.jpg" loading="lazy" decoding="async" alt="Varal de teto instalado em lavanderia">
               <span class="gallery__tag">Varais</span>
               <span class="gallery__zoom" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
             </button>
           </li>
           <li class="gallery__item" data-cat="varais">
-            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Varal de parede e teto com acabamento impecável">
-              <img src="img/obras/thumbs/varais-40.jpg" data-full="img/obras/varais-40.jpg" width="540" height="720" loading="lazy" decoding="async" alt="Varal de parede e teto com acabamento impecável">
+            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Varal de teto visto de baixo, preso por cabos">
+              <img src="img/obras/thumbs/varais-40.jpg" width="540" height="720" data-full="img/obras/varais-40.jpg" loading="lazy" decoding="async" alt="Varal de teto visto de baixo, preso por cabos">
               <span class="gallery__tag">Varais</span>
               <span class="gallery__zoom" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
             </button>
           </li>
           <li class="gallery__item" data-cat="varais">
-            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Varal de teto instalado em área de serviço em São Paulo">
-              <img src="img/obras/thumbs/varais-41.jpg" data-full="img/obras/varais-41.jpg" width="324" height="720" loading="lazy" decoding="async" alt="Varal de teto instalado em área de serviço em São Paulo">
+            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Varal de teto em área de serviço com janela">
+              <img src="img/obras/thumbs/varais-41.jpg" width="324" height="720" data-full="img/obras/varais-41.jpg" loading="lazy" decoding="async" alt="Varal de teto em área de serviço com janela">
               <span class="gallery__tag">Varais</span>
               <span class="gallery__zoom" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
             </button>
           </li>
           <li class="gallery__item" data-cat="varais">
-            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Fabricação e instalação de varal de teto sob medida">
-              <img src="img/obras/thumbs/varais-42.jpg" data-full="img/obras/varais-42.jpg" width="324" height="720" loading="lazy" decoding="async" alt="Fabricação e instalação de varal de teto sob medida">
+            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Varal de teto em área de serviço com piso e parede azulejados">
+              <img src="img/obras/thumbs/varais-42.jpg" width="324" height="720" data-full="img/obras/varais-42.jpg" loading="lazy" decoding="async" alt="Varal de teto em área de serviço com piso e parede azulejados">
               <span class="gallery__tag">Varais</span>
               <span class="gallery__zoom" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
             </button>
           </li>
           <li class="gallery__item" data-cat="varais">
-            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Varal de parede e teto com acabamento impecável">
-              <img src="img/obras/thumbs/varais-43.jpg" data-full="img/obras/varais-43.jpg" width="324" height="720" loading="lazy" decoding="async" alt="Varal de parede e teto com acabamento impecável">
+            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Varal de teto com várias varetas em lavanderia">
+              <img src="img/obras/thumbs/varais-43.jpg" width="324" height="720" data-full="img/obras/varais-43.jpg" loading="lazy" decoding="async" alt="Varal de teto com várias varetas em lavanderia">
               <span class="gallery__tag">Varais</span>
               <span class="gallery__zoom" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
             </button>
           </li>
           <li class="gallery__item" data-cat="varais">
-            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Varal de teto instalado em área de serviço em São Paulo">
-              <img src="img/obras/thumbs/varais-44.jpg" data-full="img/obras/varais-44.jpg" width="324" height="720" loading="lazy" decoding="async" alt="Varal de teto instalado em área de serviço em São Paulo">
+            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Varal de teto em área de serviço com parede de azulejos decorados">
+              <img src="img/obras/thumbs/varais-44.jpg" width="324" height="720" data-full="img/obras/varais-44.jpg" loading="lazy" decoding="async" alt="Varal de teto em área de serviço com parede de azulejos decorados">
               <span class="gallery__tag">Varais</span>
               <span class="gallery__zoom" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
             </button>
           </li>
           <li class="gallery__item" data-cat="mosqueteiras">
-            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Tela mosqueteira sob medida em porta de varanda em São Paulo">
-              <img src="img/obras/thumbs/mosqueteiras-45.jpg" data-full="img/obras/mosqueteiras-45.jpg" width="324" height="720" loading="lazy" decoding="async" alt="Tela mosqueteira sob medida em porta de varanda em São Paulo">
+            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Tela mosqueteira em porta de correr de varanda">
+              <img src="img/obras/thumbs/mosqueteiras-45.jpg" width="324" height="720" data-full="img/obras/mosqueteiras-45.jpg" loading="lazy" decoding="async" alt="Tela mosqueteira em porta de correr de varanda">
               <span class="gallery__tag">Telas Mosqueteiras</span>
               <span class="gallery__zoom" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
             </button>
           </li>
           <li class="gallery__item" data-cat="mosqueteiras">
-            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Instalação de tela mosqueteira em janela de apartamento">
-              <img src="img/obras/thumbs/mosqueteiras-46.jpg" data-full="img/obras/mosqueteiras-46.jpg" width="324" height="720" loading="lazy" decoding="async" alt="Instalação de tela mosqueteira em janela de apartamento">
+            <button class="gallery__btn" type="button" aria-label="Ampliar foto: Tela mosqueteira em janela basculante">
+              <img src="img/obras/thumbs/mosqueteiras-46.jpg" width="324" height="720" data-full="img/obras/mosqueteiras-46.jpg" loading="lazy" decoding="async" alt="Tela mosqueteira em janela basculante">
               <span class="gallery__tag">Telas Mosqueteiras</span>
               <span class="gallery__zoom" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
             </button>
@@ -653,7 +697,7 @@
   <button class="lightbox__close" type="button" aria-label="Fechar"><svg><use href="#i-close"/></svg></button>
   <button class="lightbox__nav lightbox__nav--prev" type="button" aria-label="Foto anterior"><svg><use href="#i-arrow"/></svg></button>
   <figure class="lightbox__figure">
-    <img class="lightbox__img" src="" alt="">
+    <img class="lightbox__img" alt="">
     <figcaption class="lightbox__caption"><span class="lightbox__count"></span></figcaption>
   </figure>
   <button class="lightbox__nav lightbox__nav--next" type="button" aria-label="Próxima foto"><svg><use href="#i-arrow"/></svg></button>
@@ -665,7 +709,7 @@
 <section class="section about" id="sobre" aria-labelledby="sobre-title">
   <div class="container about__grid">
     <div class="about__media reveal" data-reveal="up">
-      <img src="img/obras/redes-04.jpg" width="1200" height="675" loading="lazy" alt="Rede de proteção em varanda de apartamento à noite, instalada pela Lucas Proteções" data-parallax>
+      <img src="img/obras/redes-04.jpg" width="1500" height="675" loading="lazy" alt="Rede de proteção em varanda de apartamento à noite, instalada pela Lucas Proteções" data-parallax>
       <div class="about__badge">
         <img src="img/logo/logo-96.jpg" width="56" height="56" loading="lazy" alt="Logotipo Lucas Proteções">
         <span>Segurança com<br>acabamento premium</span>
@@ -724,9 +768,10 @@
 <!-- =====================================================================
      6. DEPOIMENTOS
      ⚠️ Os textos abaixo são MODELOS. Substitua por depoimentos reais
-        (e autorizados) dos clientes antes de publicar o site.
+        (e autorizados) dos clientes. A seção está OCULTA: depois de
+        preencher, remova o atributo "hidden" da <section>.
      ===================================================================== -->
-<section class="section testimonials" id="depoimentos" aria-labelledby="depoimentos-title">
+<section class="section testimonials" id="depoimentos" hidden aria-labelledby="depoimentos-title">
   <div class="container">
     <header class="section__head">
       <p class="eyebrow reveal" data-reveal="fade">Depoimentos</p>
@@ -795,7 +840,7 @@
   <div class="container cta__inner">
     <h2 class="cta__title" id="cta-title" data-split>Não deixe a segurança da sua família para depois.</h2>
     <p class="cta__lead reveal" data-reveal="up" data-delay="300">Fale agora com a nossa equipe e receba seu orçamento grátis.</p>
-    <a class="btn btn--primary btn--lg reveal btn--shine" data-reveal="up" data-delay="450" href="#" data-wa="especialista" data-magnetic target="_blank" rel="noopener">
+    <a class="btn btn--primary btn--lg reveal btn--shine" data-reveal="up" data-delay="450" href="#" data-wa="especialista" data-magnetic target="_blank" rel="noopener noreferrer">
       <svg class="btn__icon btn__icon--lead"><use href="#i-whatsapp"/></svg>
       <span class="btn__label">Falar com um Especialista Agora</span>
     </a>
@@ -828,13 +873,13 @@
     <div class="footer__col">
       <h2>Contato</h2>
       <ul>
-        <li><a href="#" data-wa="geral" target="_blank" rel="noopener">WhatsApp</a></li>
-        <li><a href="#" data-ig target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="#" data-wa="geral" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+        <li><a href="#" data-ig target="_blank" rel="noopener noreferrer">Instagram</a></li>
         <li>Atendimento em São Paulo e região</li>
       </ul>
       <div class="footer__social">
-        <a href="#" data-wa="geral" target="_blank" rel="noopener" aria-label="WhatsApp da Lucas Proteções"><svg><use href="#i-whatsapp"/></svg></a>
-        <a href="#" data-ig target="_blank" rel="noopener" aria-label="Instagram da Lucas Proteções"><svg><use href="#i-instagram"/></svg></a>
+        <a href="#" data-wa="geral" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp da Lucas Proteções"><svg><use href="#i-whatsapp"/></svg></a>
+        <a href="#" data-ig target="_blank" rel="noopener noreferrer" aria-label="Instagram da Lucas Proteções"><svg><use href="#i-instagram"/></svg></a>
       </div>
     </div>
   </div>
@@ -848,11 +893,11 @@
      BOTÃO FLUTUANTE (canto inferior direito): WhatsApp
      ===================================================================== -->
 <div class="fab" aria-label="Contato rápido">
-  <a class="fab__btn fab__btn--wa" href="#" data-wa="geral" target="_blank" rel="noopener" aria-label="Falar com a Lucas Proteções no WhatsApp">
+  <a class="fab__btn fab__btn--wa" href="#" data-wa="geral" target="_blank" rel="noopener noreferrer" aria-label="Falar com a Lucas Proteções no WhatsApp">
     <svg><use href="#i-whatsapp"/></svg>
   </a>
   <!-- Botão do Instagram oculto:
-  <a class="fab__btn fab__btn--ig" href="#" data-ig target="_blank" rel="noopener" aria-label="Seguir a Lucas Proteções no Instagram">
+  <a class="fab__btn fab__btn--ig" href="#" data-ig target="_blank" rel="noopener noreferrer" aria-label="Seguir a Lucas Proteções no Instagram">
     <svg><use href="#i-instagram"/></svg>
   </a>
   -->

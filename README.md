@@ -6,6 +6,8 @@
 
 **Redes de proteção · Telas mosqueteiras · Varais sob medida**
 
+🌐 Domínio oficial: **[https://lucasprotecoes.com.br/](https://lucasprotecoes.com.br/)**
+
 Site institucional moderno, rápido e 100% responsivo, com animações inspiradas no [Melius](https://www.melius.com/) e foco em conversão via WhatsApp.
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
@@ -84,6 +86,8 @@ O projeto é feito apenas com **HTML, CSS e JavaScript puros** — sem framework
 ```text
 lucas-protecoes/
 ├── index.html              # Página única com todas as seções
+├── robots.txt              # Regras de rastreamento + endereço do sitemap
+├── sitemap.xml             # Mapa do site (página e fotos)
 ├── css/
 │   ├── fonts.css           # @font-face (fontes locais)
 │   ├── variables.css       # Tokens: cores, fontes, espaçamentos, curvas e temas claro/escuro
@@ -98,6 +102,7 @@ lucas-protecoes/
 │   └── gallery.js          # Filtro, paginação e lightbox
 ├── fonts/                  # Instrument Serif e Inter (.woff2)
 ├── img/
+│   ├── og-image.jpg        # Imagem de compartilhamento (1200×630)
 │   ├── logo/               # Logotipo (variações otimizadas e favicon)
 │   └── obras/              # Fotos dos trabalhos (+ thumbs/ para o grid)
 └── docs/screenshots/       # Imagens usadas neste README
@@ -161,12 +166,20 @@ Os três cartões em `index.html` (seção `#depoimentos`) são **modelos marcad
 
 ## 🔎 SEO
 
-- `<title>` e `meta description` otimizados para os serviços
-- Hierarquia única de títulos (`h1` → `h2` → `h3`)
-- Open Graph e Twitter Card para pré-visualização em redes sociais e WhatsApp
-- JSON-LD (`HomeAndConstructionBusiness`) — adicione `telephone` e `address` reais
-- `alt` descritivo em todas as imagens e `loading="lazy"` na galeria
-- Atualize `canonical` e `og:url` para o domínio final; para o `og:image` use URL absoluta
+- Domínio canônico: `https://lucasprotecoes.com.br/` (sem `www`)
+- `<title>` e `meta description` com serviço e cidade
+- Open Graph e Twitter Card com imagem própria em URL absoluta
+- JSON-LD (`WebSite` + `HomeAndConstructionBusiness`). Telefone, horário e redes sociais estão pendentes (modelo no comentário do `<head>`)
+- `robots.txt` e `sitemap.xml` na raiz. Ao mudar conteúdo ou fotos, atualize o `sitemap.xml` (inclusive `lastmod`)
+- `alt` descritivo, dimensões nas imagens e `loading="lazy"` abaixo da primeira dobra
+
+### Google Search Console (depois do site no ar)
+1. Adicione a propriedade. Tipo **Domínio** verifica por registro TXT no DNS; tipo **Prefixo do URL** aceita a meta tag, colada no `<head>` no local marcado.
+2. Em **Sitemaps**, envie `https://lucasprotecoes.com.br/sitemap.xml`.
+3. Em **Inspeção de URL**, solicite a indexação da página inicial.
+
+### Google Perfil da Empresa
+Use o mesmo nome, telefone e horário no perfil e no JSON-LD, e informe `https://lucasprotecoes.com.br/` como site.
 
 ## ♿ Acessibilidade e desempenho
 
@@ -181,18 +194,15 @@ Os três cartões em `index.html` (seção `#depoimentos`) são **modelos marcad
 
 ## 🌐 Publicação (deploy)
 
-**GitHub Pages** (gratuito):
+Repositório: `BrunoCarvalho07/LucasProtecoes`
 
 ```bash
-git init
 git add .
-git commit -m "feat: site institucional Lucas Proteções"
-git branch -M main
-git remote add origin https://github.com/<usuario>/<repositorio>.git
-git push -u origin main
+git commit -m "feat: SEO técnico e local para lucasprotecoes.com.br"
+git push
 ```
 
-Depois, no GitHub: **Settings → Pages → Source: Deploy from a branch → `main` / root**.
+**GitHub Pages:** em **Settings → Pages**, publique a branch `main` / root, informe `lucasprotecoes.com.br` em **Custom domain**, configure o DNS conforme a documentação do GitHub e marque **Enforce HTTPS**.
 Alternativas: Netlify, Vercel, Cloudflare Pages (arraste a pasta ou conecte o repositório).
 
 ## 🧱 Boas práticas adotadas
@@ -209,8 +219,8 @@ Alternativas: Netlify, Vercel, Cloudflare Pages (arraste a pasta ou conecte o re
 ## ✅ Checklist antes de publicar
 
 - [ ] Trocar número do WhatsApp e link do Instagram em `js/config.js`
-- [ ] Substituir os depoimentos-modelo por reais
-- [ ] Atualizar `canonical`, `og:url`, `og:image` e JSON-LD com domínio/telefone/endereço reais
+- [ ] Substituir os depoimentos-modelo por reais e remover `hidden` da seção
+- [ ] Completar o JSON-LD (telefone, horário, redes sociais)
 - [ ] Conferir cidade/região de atendimento nos textos e nos `alt`
 - [ ] Confirmar as afirmações comerciais (ex.: “resistência certificada”)
 - [ ] Testar no celular e rodar o Lighthouse
