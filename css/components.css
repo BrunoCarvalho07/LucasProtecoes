@@ -517,7 +517,7 @@
 }
 
 /* ==========================================================================
-   BOTÕES FLUTUANTES (WhatsApp + Instagram)
+   BOTÃO FLUTUANTE (WhatsApp)
    ========================================================================== */
 .fab {
   position: fixed; z-index: 90; right: max(1rem, env(safe-area-inset-right)); bottom: max(1rem, env(safe-area-inset-bottom));
@@ -531,8 +531,6 @@
 .fab__btn svg { width: 28px; height: 28px; fill: currentColor; }
 .fab__btn:hover { transform: scale(1.1) translateY(-3px); }
 .fab__btn--wa { background: var(--wa); }
-/* Degradê oficial do Instagram */
-.fab__btn--ig { background: linear-gradient(45deg, #feda75 0%, #fa7e1e 25%, #d62976 50%, #962fbf 75%, #4f5bd5 100%); }
 /* Anéis de pulsação do WhatsApp (keyframes em animations.css) */
 .fab__btn--wa::before, .fab__btn--wa::after {
   content: ""; position: absolute; inset: 0; border-radius: 50%; border: 2px solid var(--wa); animation: pulse-ring 2.4s var(--ease-out) infinite; pointer-events: none;

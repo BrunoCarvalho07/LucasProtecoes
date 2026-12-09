@@ -57,7 +57,7 @@ O projeto é feito apenas com **HTML, CSS e JavaScript puros** — sem framework
 | **Botões de orçamento** | Brilho dourado animado (faixa de luz + halo pulsante) para chamar atenção |
 | **Serviços** | 3 cards com botões que abrem o WhatsApp com **mensagem pré-definida por serviço** |
 | **Galeria** | 46 fotos reais, filtro por categoria (abas com indicador deslizante), paginação "Ver mais" e **lightbox** (teclado, swipe e pré-carregamento) |
-| **Conversão** | CTAs em todas as seções + 2 botões flutuantes (WhatsApp com pulsação e Instagram) |
+| **Conversão** | CTAs em todas as seções + botão flutuante do WhatsApp com pulsação |
 | **Conteúdo** | Sobre, "Como funciona", depoimentos, FAQ e CTA final |
 | **SEO** | HTML5 semântico, meta tags, Open Graph, dados estruturados (JSON-LD), `alt` descritivos, `loading="lazy"` |
 
